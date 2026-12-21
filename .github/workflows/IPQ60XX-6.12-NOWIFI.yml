@@ -41,23 +41,13 @@ jobs:
       env:
         DEBIAN_FRONTEND: noninteractive
       run: |
-        echo "===== System Information ====="
-        cat /etc/os-release
-        uname -a
-
-        echo "===== Install Dependencies ====="
-        sudo apt-get update
-        sudo apt-get install -y dos2unix libfuse-dev
-
-        echo "===== Initialize Build Environment ====="
-        curl -fsSL https://build-scripts.immortalwrt.org/init_build_environment.sh -o /tmp/init_build_environment.sh
-        bash -n /tmp/init_build_environment.sh
-        sudo bash /tmp/init_build_environment.sh
-
-        sudo apt-get autoremove --purge -y
-        sudo apt-get autoclean
-        sudo apt-get clean
-        sudo systemctl daemon-reload
+        sudo bash -c 'bash <(curl -sL https://build-scripts.immortalwrt.org/init_build_environment.sh)'
+        sudo -E apt -yqq install dos2unix
+        sudo -E apt -yqq install libfuse-dev
+        sudo -E apt -yqq autoremove --purge
+        sudo -E apt -yqq autoclean
+        sudo -E apt -yqq clean
+        sudo -E systemctl daemon-reload
         sudo timedatectl set-timezone "$TZ"
 
 
