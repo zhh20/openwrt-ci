@@ -6,7 +6,7 @@ on:
     - cron: 0 0 1 * *
 
 env:
-  REPO_URL: https://github.com/LiBwrt/openwrt-6.x.git
+  REPO_URL: https://github.com/LiBwrt/LibWrt.git
   REPO_BRANCH: 25.12-nss
   CONFIG_FILE: configs/RE-SS-01.config
   DIY_SCRIPT: ress01.sh
