@@ -1,6 +1,6 @@
 # IPQ60XX-RE-SS-01-NOWIFI
 
-京东云 RE-SS-01 的 OpenWrt 云编译：无 WIFI + 有线 NSS + 25.12 内核。
+京东云 RE-SS-01 的 OpenWrt 云编译：无 WIFI + 有线 NSS + 6.12 内核。
 
 [![Build](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-RE-SS-01-NOWIFI.yml/badge.svg)](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-RE-SS-01-NOWIFI.yml)
 [![Release](https://img.shields.io/badge/下载-Releases-blueviolet.svg)](https://github.com/zhh20/openwrt-ci/releases/tag/IPQ60XX-RE-SS-01-NOWIFI)
@@ -9,7 +9,7 @@
 | :--- | :--- |
 | 设备 | 京东云 RE-SS-01（`qualcommax/ipq60xx`，无 WIFI） |
 | 源码 | [LibWrt](https://github.com/LiBwrt/LibWrt.git) 分支 `25.12-nss` |
-| 内核 | 25.12.x |
+| 内核 | 6.12.x |
 | 包管理 | apk |
 | 地址 / 账号 | `10.0.0.1`，`root` / `password` |
 | 环境 / 耗时 | GitHub Actions `ubuntu-24.04`，约 3.5 小时 |
