@@ -1,9 +1,9 @@
-# IPQ60XX-6.12-NOWIFI
+# IPQ60XX-RE-SS-01-NOWIFI
 
 京东云 RE-SS-01（IPQ60XX / IPQ6018）的 OpenWrt 云编译仓库：**无 WIFI + 有线 NSS 加速 + 6.12 内核**，单机型、单工作流、每月自动构建一次。
 
-[![Build](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-25.12-NOWIFI.yml/badge.svg)](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-25.12-NOWIFI.yml)
-[![Release](https://img.shields.io/badge/下载-Releases-blueviolet.svg)](https://github.com/zhh20/openwrt-ci/releases/tag/IPQ60XX-6.12-NOWIFI)
+[![Build](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-RE-SS-01-NOWIFI.yml/badge.svg)](https://github.com/zhh20/openwrt-ci/actions/workflows/IPQ60XX-RE-SS-01-NOWIFI.yml)
+[![Release](https://img.shields.io/badge/下载-Releases-blueviolet.svg)](https://github.com/zhh20/openwrt-ci/releases/tag/IPQ60XX-RE-SS-01-NOWIFI)
 
 ## 固件信息
 
@@ -18,7 +18,7 @@
 | 默认地址 | `10.0.0.1` |
 | 默认账号 | `root` / `password` |
 | 构建环境 | GitHub Actions，`ubuntu-24.04`，约 3.5 小时 |
-| 发布 Tag | `IPQ60XX-6.12-NOWIFI`（每次构建覆盖更新，不新增 release） |
+| 发布 Tag | `IPQ60XX-RE-SS-01-NOWIFI`（每次构建覆盖更新，不新增 release） |
 
 已内置的主要插件：PassWall（含 Xray/SingBox/Haproxy/SS-Rust）、HomeProxy、Sing-Box、SmartDNS、ChinaDNS-NG、Lucky、qBittorrent-EE、Samba4、ZeroTier、WireGuard、QoS、Watchcat、WOL+、TTYD、Argon 主题、iperf3、htop、btrfs-progs。
 
@@ -27,7 +27,7 @@
 ```
 .
 ├── .github/workflows/
-│   └── IPQ60XX-25.12-NOWIFI.yml   # 唯一的编译工作流
+│   └── IPQ60XX-RE-SS-01-NOWIFI.yml   # 唯一的编译工作流
 ├── configs/
 │   └── RE-SS-01.config            # 编译配置（增量式，只写与默认不同的项）
 ├── ress01.sh                      # DIY 脚本：改默认 IP、TTYD 免登录、追加插件
@@ -41,10 +41,10 @@
 
 两种方式：
 
-1. **手动**：仓库 `Actions` → 左侧 `IPQ60XX-6.12-NOWIFI` → `Run workflow` → 选 `main` 分支执行。
+1. **手动**：仓库 `Actions` → 左侧 `IPQ60XX-RE-SS-01-NOWIFI` → `Run workflow` → 选 `main` 分支执行。
 2. **定时**：每月 1 日 00:00 UTC（北京时间 08:00）自动跑一次。
 
-编译完成后固件自动发布到 [`Releases`](https://github.com/zhh20/openwrt-ci/releases/tag/IPQ60XX-6.12-NOWIFI)，包含：
+编译完成后固件自动发布到 [`Releases`](https://github.com/zhh20/openwrt-ci/releases/tag/IPQ60XX-RE-SS-01-NOWIFI)，包含：
 
 - `libwrt-qualcommax-ipq60xx-jdcloud_re-ss-01-squashfs-sysupgrade.bin` —— 已在跑 OpenWrt 时升级用
 - `libwrt-qualcommax-ipq60xx-jdcloud_re-ss-01-squashfs-factory.bin` —— 首次刷入用
